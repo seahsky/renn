@@ -1,0 +1,39 @@
+{
+  "name": "@seahsky/renn",
+  "version": "0.1.0",
+  "description": "Normalize folder names in the current directory to a chosen casing style.",
+  "type": "module",
+  "bin": {
+    "renn": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seahsky/renn.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "change-case": "^5.4.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
